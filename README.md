@@ -1,6 +1,6 @@
 # 📚 Docs Lab
 
-Playground for testing documentation generators
+Playground to test/learn documentation generators
 
 ## Docs Generators
 - https://vitepress.dev/
